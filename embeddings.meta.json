@@ -1,0 +1,6 @@
+{
+  "checksum": "5885a92aece43b313ce7a413a0ac7810be28f313edbddc43de4e9d1bd016e6f5",
+  "model_name": "all-MiniLM-L6-v2",
+  "num_articles": 250,
+  "embedding_dim": 384
+}
